@@ -1,0 +1,52 @@
+{
+  "ttest_champions_vs_atrisk_aov": {
+    "test_name": "Welch's Two-Sample t-test",
+    "null_hypothesis": "H0: Mean Average Order Value (AOV) is equal between Champions and At-Risk customer segments.",
+    "group1_mean": 581.35,
+    "group2_mean": 494.6,
+    "statistic": 13.0457,
+    "p_value": 4.071498440230044e-37,
+    "significant_alpha_0_05": true,
+    "interpretation": "Reject H0 (t=13.046, p=4.071e-37): Champions spend significantly more per order ($581.35) than At-Risk customers ($494.60)."
+  },
+  "ttest_discounted_vs_fullprice_orders": {
+    "test_name": "Welch's Two-Sample t-test",
+    "null_hypothesis": "H0: Mean invoice order value is equal between discounted orders and full-price orders.",
+    "group1_mean": 592.59,
+    "group2_mean": 451.86,
+    "statistic": 29.7306,
+    "p_value": 3.374058906703679e-191,
+    "significant_alpha_0_05": true,
+    "interpretation": "Reject H0 (t=29.731, p=3.374e-191): Discounted invoices average $592.59 vs $451.86 for full-price orders."
+  },
+  "chi_square_channel_vs_churn": {
+    "test_name": "Pearson Chi-Square Test of Independence",
+    "null_hypothesis": "H0: Customer churn status (IsChurned) is independent of Primary Acquisition/Purchase Channel.",
+    "statistic": 102.9059,
+    "dof": 2,
+    "cramers_v": 0.1749,
+    "p_value": 4.510913659626706e-23,
+    "significant_alpha_0_05": true,
+    "contingency_table": {
+      "0": {
+        "Marketplace": 225,
+        "Mobile App": 482,
+        "Web Store": 519
+      },
+      "1": {
+        "Marketplace": 733,
+        "Mobile App": 608,
+        "Web Store": 798
+      }
+    },
+    "interpretation": "Reject H0 (chi2=102.91, dof=2, p=4.511e-23, Cramer's V=0.175): Churn rates differ significantly across channels, with Marketplace showing elevated churn vs. Mobile App/Web."
+  },
+  "anova_aov_across_segments": {
+    "test_name": "One-Way ANOVA (F-test)",
+    "null_hypothesis": "H0: Mean Average Order Value (AOV) is identical across all 4 RFM customer segments.",
+    "statistic": 353.7466,
+    "p_value": 1.2140768131963834e-199,
+    "significant_alpha_0_05": true,
+    "interpretation": "Reject H0 (F=353.75, p=1.214e-199): Statistically significant AOV variance exists across the 4 K-Means segments."
+  }
+}

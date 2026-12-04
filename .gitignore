@@ -1,0 +1,18 @@
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Jupyter & OS artifacts
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Local secrets
+.env
+.streamlit/secrets.toml

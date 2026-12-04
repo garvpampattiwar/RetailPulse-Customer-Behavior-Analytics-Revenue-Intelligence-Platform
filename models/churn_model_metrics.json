@@ -1,0 +1,112 @@
+{
+  "champion_model": "RandomForest",
+  "train_samples": 2692,
+  "test_samples": 673,
+  "overall_churn_rate": 0.6357,
+  "candidates": {
+    "RandomForest": {
+      "cv_roc_auc_mean": 0.9095305620450851,
+      "cv_roc_auc_std": 0.010148882501435499,
+      "cv_f1_mean": 0.8691705869656061,
+      "test_roc_auc": 0.8993705893572381,
+      "test_pr_auc": 0.9175386907681813,
+      "test_accuracy": 0.8291233283803864,
+      "test_precision": 0.8771084337349397,
+      "test_recall": 0.8504672897196262,
+      "test_f1": 0.863582443653618,
+      "confusion_matrix": [
+        [
+          194,
+          51
+        ],
+        [
+          64,
+          364
+        ]
+      ]
+    },
+    "XGBoost": {
+      "cv_roc_auc_mean": 0.9052579281735348,
+      "cv_roc_auc_std": 0.012135765636700161,
+      "cv_f1_mean": 0.8626881497614513,
+      "test_roc_auc": 0.8939061605950791,
+      "test_pr_auc": 0.9114817902570436,
+      "test_accuracy": 0.8187221396731055,
+      "test_precision": 0.8805970149253731,
+      "test_recall": 0.8271028037383178,
+      "test_f1": 0.8530120481927711,
+      "confusion_matrix": [
+        [
+          197,
+          48
+        ],
+        [
+          74,
+          354
+        ]
+      ]
+    }
+  },
+  "top_shap_features": [
+    {
+      "feature": "OrdersPerActiveMonth",
+      "mean_abs_shap": 0.07042240145661403
+    },
+    {
+      "feature": "Recency",
+      "mean_abs_shap": 0.05597230615563774
+    },
+    {
+      "feature": "EstimatedCLV_12M",
+      "mean_abs_shap": 0.04890195058901148
+    },
+    {
+      "feature": "Recent90dSpend",
+      "mean_abs_shap": 0.038662485159847215
+    },
+    {
+      "feature": "R_Score",
+      "mean_abs_shap": 0.0325413260984144
+    },
+    {
+      "feature": "Recent90dOrders",
+      "mean_abs_shap": 0.02739323078460423
+    },
+    {
+      "feature": "AvgInterPurchaseDays",
+      "mean_abs_shap": 0.025764221963243867
+    },
+    {
+      "feature": "Prior90dSpend",
+      "mean_abs_shap": 0.024252099960406427
+    },
+    {
+      "feature": "TenureDays",
+      "mean_abs_shap": 0.020191576788441152
+    },
+    {
+      "feature": "Prior90dOrders",
+      "mean_abs_shap": 0.019646805872432737
+    },
+    {
+      "feature": "AvgBasketSize",
+      "mean_abs_shap": 0.01352565512679719
+    },
+    {
+      "feature": "Monetary",
+      "mean_abs_shap": 0.009840080890798297
+    },
+    {
+      "feature": "RFM_Score",
+      "mean_abs_shap": 0.009268891170573019
+    },
+    {
+      "feature": "SpendTrendRatio",
+      "mean_abs_shap": 0.00781913102061356
+    },
+    {
+      "feature": "AvgOrderValue",
+      "mean_abs_shap": 0.007019216555205696
+    }
+  ]
+}

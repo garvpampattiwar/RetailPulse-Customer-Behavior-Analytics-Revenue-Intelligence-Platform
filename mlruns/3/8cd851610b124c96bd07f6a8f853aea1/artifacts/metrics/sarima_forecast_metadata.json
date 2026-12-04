@@ -1,0 +1,54 @@
+{
+  "model_type": "SARIMA",
+  "order": [
+    0,
+    1,
+    1
+  ],
+  "seasonal_order": [
+    0,
+    1,
+    1,
+    12
+  ],
+  "aic": 76.48,
+  "bic": 73.78,
+  "adf_raw_stat": -2.6702,
+  "adf_raw_pvalue": 0.0793,
+  "adf_diff1_stat": -3.0881,
+  "adf_diff1_pvalue": 0.0274,
+  "holdout_months": 3,
+  "holdout_mae": 21218.36,
+  "holdout_rmse": 32294.37,
+  "holdout_mape_pct": 3.68,
+  "random_state": 42,
+  "forecast": [
+    {
+      "MonthStart": "2026-07-01",
+      "YearMonth": "2026-07",
+      "ForecastRevenue": 584912.24,
+      "Lower80": 524597.66,
+      "Upper80": 645226.82,
+      "Lower95": 492669.05,
+      "Upper95": 677155.43
+    },
+    {
+      "MonthStart": "2026-08-01",
+      "YearMonth": "2026-08",
+      "ForecastRevenue": 589622.35,
+      "Lower80": 520979.58,
+      "Upper80": 658265.12,
+      "Lower95": 484642.29,
+      "Upper95": 694602.41
+    },
+    {
+      "MonthStart": "2026-09-01",
+      "YearMonth": "2026-09",
+      "ForecastRevenue": 614043.1,
+      "Lower80": 537978.57,
+      "Upper80": 690107.63,
+      "Lower95": 497712.44,
+      "Upper95": 730373.75
+    }
+  ]
+}

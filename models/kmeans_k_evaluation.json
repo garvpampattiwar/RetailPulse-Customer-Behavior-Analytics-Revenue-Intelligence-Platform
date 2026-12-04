@@ -1,0 +1,54 @@
+{
+  "optimal_k": 4,
+  "final_silhouette": 0.3842,
+  "final_davies_bouldin": 0.9055,
+  "final_calinski_harabasz": 3340.64,
+  "cluster_mapping": {
+    "0": "Champions",
+    "3": "Potential Loyalists",
+    "2": "At-Risk",
+    "1": "Hibernating"
+  },
+  "k_sweep": [
+    {
+      "k": 2,
+      "inertia": 4389.728229242053,
+      "silhouette_score": 0.48073319169716916
+    },
+    {
+      "k": 3,
+      "inertia": 3417.511662277211,
+      "silhouette_score": 0.35159135924362916
+    },
+    {
+      "k": 4,
+      "inertia": 2535.27889031914,
+      "silhouette_score": 0.38424719082538955
+    },
+    {
+      "k": 5,
+      "inertia": 2020.5179146523212,
+      "silhouette_score": 0.35208059502689454
+    },
+    {
+      "k": 6,
+      "inertia": 1715.1569135213185,
+      "silhouette_score": 0.35464918504414383
+    },
+    {
+      "k": 7,
+      "inertia": 1518.9547495804886,
+      "silhouette_score": 0.3275695478456198
+    },
+    {
+      "k": 8,
+      "inertia": 1369.6645696924936,
+      "silhouette_score": 0.3246946237013843
+    },
+    {
+      "k": 9,
+      "inertia": 1220.6469839316528,
+      "silhouette_score": 0.32563215059405565
+    }
+  ]
+}
